@@ -43,14 +43,6 @@ The goal of this project is to practice C++ fundamentals and strengthen problem-
 
 ---
 
-## 🚀 How to Run
-
-1. Open the project in Visual Studio
-2. Build the solution
-3. Run the program (Start Without Debugging)
-
----
-
 ## 📷 Preview
 
 <p align="center">
